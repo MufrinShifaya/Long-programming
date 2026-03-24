@@ -68,7 +68,7 @@ class ParkingLot {
 }
 
 public class Main {
-    public static void main(String[] args) {
+    public static void Parking Vehicle(String[] args) {
         Scanner sc = new Scanner(System.in);
         ParkingLot lot = new ParkingLot(); // default slots
 
